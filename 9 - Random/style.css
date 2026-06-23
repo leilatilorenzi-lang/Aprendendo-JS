@@ -1,0 +1,19 @@
+body {
+    text-align: center;
+}
+#button1 {
+    background-color: rgb(9, 9, 175);
+    color: rgb(255, 255, 255);
+    border-radius: 20px;
+    padding: 25px 125px;
+    text-align: center;
+    font-size: 25px;
+}
+
+#button1:hover {
+    background-color: rgb(9, 9, 100);
+}
+
+.mylabels {
+    font-size: 5em;
+}

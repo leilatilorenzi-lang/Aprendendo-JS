@@ -1,0 +1,6 @@
+{
+    "Person": "SpongeBob",
+    "Age": 30,
+    "IsEmployed": true,
+    "hobbies": ["JellyFishing", "karate", "Cooking"]
+}

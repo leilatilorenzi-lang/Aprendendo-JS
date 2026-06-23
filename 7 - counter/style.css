@@ -1,0 +1,21 @@
+#counter {
+    text-align: center;
+    display: block;
+    font-size: 10em;
+}
+
+#counterbuttons {
+    text-align: center;
+}
+.button {
+    padding: 10px 20px;
+    font-size: 2em;
+    color: white;
+    background-color: rgb(9, 9, 133);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: ground-color 0.25s;
+}
+.button:hover {
+    background-color: rgb(36, 58, 255);
+}

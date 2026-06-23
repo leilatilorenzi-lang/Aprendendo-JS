@@ -1,0 +1,20 @@
+[{
+    "Person": "SpongeBob",
+    "Age": 30,
+    "IsEmployed": true
+},
+{
+    "Person": "Patrick",
+    "Age": 34,
+    "IsEmployed": false
+},
+{
+    "Person": "Squidward",
+    "Age": 50,
+    "IsEmployed": true
+},
+{
+    "Person": "Sandy",
+    "Age": 27,
+    "IsEmployed": false
+}]
